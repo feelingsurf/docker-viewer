@@ -23,6 +23,7 @@ RUN apt-get update \
     libsecret-1-0 \
     libxss1 \
     libxtst6 \
+    procps \
     xdg-utils \
     xvfb \
     && rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/* \
