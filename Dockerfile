@@ -1,7 +1,7 @@
 FROM debian:bookworm-slim
 
 ENV DEBIAN_FRONTEND=noninteractive \
-    FSVIEWER_VERSION=2.7.2
+    FSVIEWER_VERSION=2.7.3
 
 LABEL org.opencontainers.image.version="${FSVIEWER_VERSION}" \
       org.opencontainers.image.title="FeelingSurf Viewer" \
